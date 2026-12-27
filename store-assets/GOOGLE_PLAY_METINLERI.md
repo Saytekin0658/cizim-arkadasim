@@ -9,12 +9,12 @@
 
 ### Kısa Açıklama (73 / 80 karakter)
 ```text
-5-7 yaş çocuklar için sesli, reklamsız ve adım adım kağıda çizim rehberi!
+5-7 yaş çocuklar için sesli, üyeliksiz ve adım adım kağıda çizim rehberi!
 ```
 
 ### Tam Açıklama
 ```text
-Çizim Arkadaşım, 5-7 yaş arası çocukların gerçek kağıt ve kalemle adım adım resim çizmeyi öğrenmesi için tasarlanmış eğlenceli, güvenli ve tamamen reklamsız bir çizim rehberidir!
+Çizim Arkadaşım, 5-7 yaş arası çocukların gerçek kağıt ve kalemle adım adım resim çizmeyi öğrenmesi için tasarlanmış eğlenceli ve güvenli bir çizim rehberidir!
 
 Çocuğunuz ekrana bakarak adım adım çizgileri takip eder, kendi kağıdına çizer ve her adımda Türkçe sesli yönergelerle desteklenir. Okuma-yazma gerektirmeyen büyük ikonlu arayüzü sayesinde çocuklar tek başına kolayca kullanabilir.
 
@@ -23,7 +23,7 @@
 • Adım Adım Hareketli Rehber: Her adımda hareketli kalem ucuyla çizginin nereden başlayıp nerede bittiğini net şekilde gösterir.
 • Türkçe Sesli Yönerge: Her çizim adımında çocuk dostu, anlaşılır sesli anlatım.
 • Okuma Gerektirmeyen Tasarım: 5-7 yaş için özel büyük dokunma alanları ve renkli simgeler.
-• %100 Reklamsız ve Çevrimdışı: İnternet bağlantısı gerektirmez; reklam, üyelik veya uygulama içi satın alma içermez.
+• Üyelik Gerektirmez ve Çevrimdışı: Hesap açma veya üyelik ücreti olmadan, internet bağlantısı gerektirmeden her yerde kullanılabilir.
 • Sürekli Gelişen İçerik: İlerleyen güncellemelerle yeni yaş seviyeleri (7-9 Yaş, 9+ Yaş) ve yeni çizim kategorileri eklenecektir.
 
 Kağıt ve kalemleri hazırlayın, Çizim Arkadaşım ile çizmeye başlayalım!
@@ -36,7 +36,7 @@ Kağıt ve kalemleri hazırlayın, Çizim Arkadaşım ile çizmeye başlayalım!
 - **Kategori:** Eğitim (Education)
 - **İletişim E-postası:** `saytekin.gemini@gmail.com`
 - **Gizlilik Politikası URL'si:** `https://<vercel-alan-adin>/privacy`
-- **Reklamlar:** Hayır, uygulamam reklam içermiyor.
+- **Reklamlar:** İlk sürümde reklam SDK'sı bulunmadığı için `Hayır` seçin; ileride Aile Politikası uyumlu reklam eklendiğinde Play Console üzerinden `Evet` olarak güncelleyin.
 - **Uygulama Erişimi:** Özel erişim veya giriş gerekmiyor (tüm özellikler doğrudan açık).
 - **Hedef Kitle (Aile Politikası):**
   - Yaş grupları: `5 yaş ve altı` + `6–8 yaş`

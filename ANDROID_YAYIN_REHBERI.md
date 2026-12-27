@@ -49,7 +49,7 @@ Google Play yalnızca imzalı `.aab` dosyası kabul eder.
 3. **Uygulama İçeriği & Çocuk / Aile Politikası (5–7 Yaş):**
    - **Hedef Kitle:** `5 yaş ve altı` / `6–8 yaş` seçeneklerini işaretle.
    - **Veri Güvenliği:** "Kullanıcı verisi toplanmıyor ve paylaşılmıyor" olarak işaretle.
-   - **Reklamlar:** "Uygulamam reklam içermiyor" seç.
+   - **Reklamlar:** İlk sürümde reklam SDK'sı yoksa "Hayır" seçin (ileride Aile Politikası uyumlu reklam eklendiğinde "Evet" olarak güncellenir).
    - **Gizlilik Politikası:** `https://<senin-alan-adin>/privacy` adresini gir.
 4. **Mağaza Görselleri (Store Listing):**
    - **Uygulama Simgesi:** `512 × 512 px` PNG (`assets/icon-only.png` veya `public/icons/icon-512.png` kullanılabilir).
