@@ -1,0 +1,36 @@
+{
+  "name": "cizim-arkadasim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:native": "vite build --mode capacitor",
+    "cap:sync:android": "npm run build:native && npx cap sync android",
+    "cap:open:android": "npx cap open android",
+    "cap:assets:android": "npx capacitor-assets generate --android --iconBackgroundColor #FFF4D6 --splashBackgroundColor #FFF8EC"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.1",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3",
+    "canvas-confetti": "^1.9.3",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1",
+    "@tailwindcss/vite": "^4.0.9",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}

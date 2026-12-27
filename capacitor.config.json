@@ -1,0 +1,26 @@
+{
+  "appId": "com.cizimarkadasim.app",
+  "appName": "Çizim Arkadaşım",
+  "webDir": "dist",
+  "backgroundColor": "#FFF8EC",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 900,
+      "launchAutoHide": true,
+      "backgroundColor": "#FFF8EC",
+      "showSpinner": false,
+      "splashFullScreen": false,
+      "splashImmersive": false
+    },
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "LIGHT",
+      "backgroundColor": "#FFF8EC"
+    }
+  }
+}
