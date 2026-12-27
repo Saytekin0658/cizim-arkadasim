@@ -1,0 +1,50 @@
+# Google Play Console Mağaza Metinleri ve Form Rehberi
+
+## 1. Mağaza Girişi (Store Listing)
+
+### Uygulama Adı (15 / 30 karakter)
+```text
+Çizim Arkadaşım
+```
+
+### Kısa Açıklama (73 / 80 karakter)
+```text
+5-7 yaş çocuklar için sesli, reklamsız ve adım adım kağıda çizim rehberi!
+```
+
+### Tam Açıklama
+```text
+Çizim Arkadaşım, 5-7 yaş arası çocukların gerçek kağıt ve kalemle adım adım resim çizmeyi öğrenmesi için tasarlanmış eğlenceli, güvenli ve tamamen reklamsız bir çizim rehberidir!
+
+Çocuğunuz ekrana bakarak adım adım çizgileri takip eder, kendi kağıdına çizer ve her adımda Türkçe sesli yönergelerle desteklenir. Okuma-yazma gerektirmeyen büyük ikonlu arayüzü sayesinde çocuklar tek başına kolayca kullanabilir.
+
+Öne Çıkan Özellikler:
+• 100 Farklı Çizim Figürü: Hayvanlar, Dinozorlar, Çiçek ve Doğa, Eşyalar ve Araçlar olmak üzere 5 eğlenceli kategori.
+• Adım Adım Hareketli Rehber: Her adımda hareketli kalem ucuyla çizginin nereden başlayıp nerede bittiğini net şekilde gösterir.
+• Türkçe Sesli Yönerge: Her çizim adımında çocuk dostu, anlaşılır sesli anlatım.
+• Okuma Gerektirmeyen Tasarım: 5-7 yaş için özel büyük dokunma alanları ve renkli simgeler.
+• %100 Reklamsız ve Çevrimdışı: İnternet bağlantısı gerektirmez; reklam, üyelik veya uygulama içi satın alma içermez.
+• Sürekli Gelişen İçerik: İlerleyen güncellemelerle yeni yaş seviyeleri (7-9 Yaş, 9+ Yaş) ve yeni çizim kategorileri eklenecektir.
+
+Kağıt ve kalemleri hazırlayın, Çizim Arkadaşım ile çizmeye başlayalım!
+```
+
+---
+
+## 2. Google Play Console Başvuru Formu Cevapları
+
+- **Kategori:** Eğitim (Education)
+- **İletişim E-postası:** `saytekin.gemini@gmail.com`
+- **Gizlilik Politikası URL'si:** `https://<vercel-alan-adin>/privacy`
+- **Reklamlar:** Hayır, uygulamam reklam içermiyor.
+- **Uygulama Erişimi:** Özel erişim veya giriş gerekmiyor (tüm özellikler doğrudan açık).
+- **Hedef Kitle (Aile Politikası):**
+  - Yaş grupları: `5 yaş ve altı` + `6–8 yaş`
+  - Çocuklara yönelik tasarım / Aile Politikası uyumlu: **Evet**
+- **Veri Güvenliği (Data Safety):**
+  - Uygulamanız gerekli kullanıcı verilerinden herhangi birini topluyor veya paylaşıyor mu? → **Hayır**
+  - *(İlerleme ve ses tercihi yalnızca cihaz içinde `localStorage` üzerinde tutulur.)*
+- **Mağaza Görselleri:**
+  - Uygulama Simgesi (`512 × 512 px`): `store-assets/icon-512.png`
+  - Özellik Grafiği (`1024 × 500 px`): `store-assets/feature-graphic-1024x500.png`
+  - Telefon Ekran Görüntüleri: Telefonunuzdan en az 2–4 adet dikey ekran görüntüsü (ana galeri + çizim ekranı + tamamlama kutlaması).

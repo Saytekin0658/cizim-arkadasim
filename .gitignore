@@ -4,6 +4,8 @@ dist
 .env*
 *.keystore
 *.jks
+KEYSTORE_YEDEK_GIZLI.txt
+*.base64.txt
 android/local.properties
 android/.gradle
 android/build
