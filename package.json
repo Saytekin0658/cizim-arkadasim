@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/generate-catalog.mjs && vite build",
     "preview": "vite preview",
+    "generate:catalog": "node scripts/generate-catalog.mjs",
     "build:native": "vite build --mode capacitor",
     "cap:sync:android": "npm run build:native && npx cap sync android",
     "cap:open:android": "npx cap open android",

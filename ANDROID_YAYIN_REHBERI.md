@@ -8,7 +8,7 @@ Bu proje **Capacitor 9** ile Android mağazasına hazır hale getirilmiştir. Wi
 
 1. `public/privacy.html` dosyasını açıp `[Google Play geliştirici e-postanızı buraya yazın]` yazan iki yeri kendi e-posta adresinle değiştir.
 2. Projeyi Vercel'e deploy et (`vercel --prod` veya GitHub üzerinden otomatik deploy).
-3. Yayınlandıktan sonra `https://<senin-alan-adin>/privacy` adresinin açıldığını doğrula. Bu adresi Google Play Console'da **Gizlilik Politikası URL'si** alanına gireceksin.
+3. Yayınlandıktan sonra `https://cizim-arkadasim.vercel.app/privacy` adresinin açıldığını doğrula. Bu adresi Google Play Console'da **Gizlilik Politikası URL'si** alanına gireceksin.
 
 ---
 
@@ -50,7 +50,7 @@ Google Play yalnızca imzalı `.aab` dosyası kabul eder.
    - **Hedef Kitle:** `5 yaş ve altı` / `6–8 yaş` seçeneklerini işaretle.
    - **Veri Güvenliği:** "Kullanıcı verisi toplanmıyor ve paylaşılmıyor" olarak işaretle.
    - **Reklamlar:** İlk sürümde reklam SDK'sı yoksa "Hayır" seçin (ileride Aile Politikası uyumlu reklam eklendiğinde "Evet" olarak güncellenir).
-   - **Gizlilik Politikası:** `https://<senin-alan-adin>/privacy` adresini gir.
+   - **Gizlilik Politikası:** `https://cizim-arkadasim.vercel.app/privacy` adresini gir.
 4. **Mağaza Görselleri (Store Listing):**
    - **Uygulama Simgesi:** `512 × 512 px` PNG (`assets/icon-only.png` veya `public/icons/icon-512.png` kullanılabilir).
    - **Özellik Grafiği (Feature Graphic):** `1024 × 500 px` PNG/JPG.
@@ -58,3 +58,11 @@ Google Play yalnızca imzalı `.aab` dosyası kabul eder.
 5. **12 Test Kullanıcısı / 14 Gün Şartı (Yeni Bireysel Hesaplar İçin):**
    - Yeni açılan bireysel hesaplarda **Üretim (Production)** açılmadan önce **Kapalı Test (Closed Testing)** kanalına en az **12 farklı Gmail hesabının** katılması ve **14 gün kesintisiz** testte kalması gerekir (kopmalara karşı 15–18 kişi eklemek en güvenlisidir).
    - 14 gün sonunda Play Console'daki "Üretime Başvur" formunu doldurup uygulamayı herkese açık yayınlayabilirsin.
+
+---
+
+## 4. Mağaza Güncellemesi Olmadan Yeni Figür Ekleme
+
+1. `src/data/animals/<id>.js` olarak yeni figürü ekle.
+2. Vercel'e deploy et (`npm run build` otomatik olarak güncel `public/catalog.json` dosyasını üretir).
+3. Kurulu Android telefonlar internete bağlandığında `https://cizim-arkadasim.vercel.app/catalog.json` üzerinden yeni figürleri otomatik indirip cihaza kaydeder — Google Play güncellemesi gerekmez.

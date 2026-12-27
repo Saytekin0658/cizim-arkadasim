@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { App as CapApp } from '@capacitor/app';
 import { StatusBar, Style } from '@capacitor/status-bar';
-import { animals, getAnimalById } from './data/animals';
+import { animals as builtInAnimals } from './data/animals';
 import HomeGallery from './components/HomeGallery';
 import DrawingGuide from './pages/DrawingGuide';
 import {
@@ -11,11 +11,19 @@ import {
   markAnimalCompleted,
   setSoundEnabled,
 } from './utils/storage';
+import {
+  getCachedRemoteFigures,
+  mergeFigures,
+  syncRemoteCatalog,
+} from './utils/catalogSync';
 import { initSpeech, stopSpeech } from './utils/speech';
 import { playTap } from './utils/sfx';
 
 export default function App() {
   const [selectedAnimalId, setSelectedAnimalId] = useState(null);
+  const [allAnimals, setAllAnimals] = useState(() =>
+    mergeFigures(builtInAnimals, getCachedRemoteFigures())
+  );
   const [completedIds, setCompletedIds] = useState(() => getCompletedAnimals());
   const [soundEnabled, setSoundEnabledState] = useState(() => getSoundEnabled());
   const selectedAnimalIdRef = useRef(selectedAnimalId);
@@ -23,6 +31,18 @@ export default function App() {
   useEffect(() => {
     selectedAnimalIdRef.current = selectedAnimalId;
   }, [selectedAnimalId]);
+
+  useEffect(() => {
+    let active = true;
+    syncRemoteCatalog(builtInAnimals).then((merged) => {
+      if (active && merged) {
+        setAllAnimals(merged);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     initSpeech();
@@ -70,7 +90,9 @@ export default function App() {
     setCompletedIds(updated);
   };
 
-  const activeAnimal = selectedAnimalId ? getAnimalById(selectedAnimalId) : null;
+  const activeAnimal = selectedAnimalId
+    ? allAnimals.find((a) => a.id === selectedAnimalId) || null
+    : null;
 
   if (activeAnimal) {
     return (
@@ -86,7 +108,7 @@ export default function App() {
 
   return (
     <HomeGallery
-      animals={animals}
+      animals={allAnimals}
       completedIds={completedIds}
       soundEnabled={soundEnabled}
       onToggleSound={handleToggleSound}

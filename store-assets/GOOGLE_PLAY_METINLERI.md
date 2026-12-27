@@ -19,7 +19,7 @@
 Çocuğunuz ekrana bakarak adım adım çizgileri takip eder, kendi kağıdına çizer ve her adımda Türkçe sesli yönergelerle desteklenir. Okuma-yazma gerektirmeyen büyük ikonlu arayüzü sayesinde çocuklar tek başına kolayca kullanabilir.
 
 Öne Çıkan Özellikler:
-• 100 Farklı Çizim Figürü: Hayvanlar, Dinozorlar, Çiçek ve Doğa, Eşyalar ve Araçlar olmak üzere 5 eğlenceli kategori.
+• 100+ Çizim Figürü (Sürekli Büyüyen Kütüphane): Hayvanlar, Dinozorlar, Çiçek ve Doğa, Eşyalar ve Araçlar olmak üzere 5 eğlenceli kategori — mağaza güncellemesi beklemeden düzenli olarak yeni çizimler eklenir.
 • Adım Adım Hareketli Rehber: Her adımda hareketli kalem ucuyla çizginin nereden başlayıp nerede bittiğini net şekilde gösterir.
 • Türkçe Sesli Yönerge: Her çizim adımında çocuk dostu, anlaşılır sesli anlatım.
 • Okuma Gerektirmeyen Tasarım: 5-7 yaş için özel büyük dokunma alanları ve renkli simgeler.
@@ -35,7 +35,7 @@ Kağıt ve kalemleri hazırlayın, Çizim Arkadaşım ile çizmeye başlayalım!
 
 - **Kategori:** Eğitim (Education)
 - **İletişim E-postası:** `saytekin.gemini@gmail.com`
-- **Gizlilik Politikası URL'si:** `https://<vercel-alan-adin>/privacy`
+- **Gizlilik Politikası URL'si:** `https://cizim-arkadasim.vercel.app/privacy`
 - **Reklamlar:** İlk sürümde reklam SDK'sı bulunmadığı için `Hayır` seçin; ileride Aile Politikası uyumlu reklam eklendiğinde Play Console üzerinden `Evet` olarak güncelleyin.
 - **Uygulama Erişimi:** Özel erişim veya giriş gerekmiyor (tüm özellikler doğrudan açık).
 - **Hedef Kitle (Aile Politikası):**
