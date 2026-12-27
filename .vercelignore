@@ -1,0 +1,8 @@
+android
+assets
+store-assets
+*.keystore
+*.jks
+KEYSTORE_YEDEK_GIZLI.txt
+*.zip
+cizim-arkadasim-debug-apk
