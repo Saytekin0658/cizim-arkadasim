@@ -39,7 +39,7 @@ export default function AnimalCard({ animal, isCompleted, onSelect }) {
                 d={p.d}
                 fill={p.isFilled ? '#334155' : 'none'}
                 stroke="#334155"
-                strokeWidth={6}
+                strokeWidth={p.strokeWidth ?? animal.strokeWidth ?? 6}
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />

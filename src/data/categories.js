@@ -5,6 +5,7 @@ export const CATEGORIES = [
   { id: 'cicek', label: 'Çiçek ve Doğa', color: '#DB2777', bg: '#FCE7F3' },
   { id: 'esya', label: 'Eşyalar', color: '#7C3AED', bg: '#EDE9FE' },
   { id: 'arac', label: 'Araçlar', color: '#0284C7', bg: '#E0F2FE' },
+  { id: 'kahraman', label: 'Kahramanlar', color: '#E11D48', bg: '#FFE4E6' },
 ];
 
 export const ANIMAL_SUBCATEGORIES = [

@@ -11,7 +11,7 @@
     "build:native": "vite build --mode capacitor",
     "cap:sync:android": "npm run build:native && npx cap sync android",
     "cap:open:android": "npx cap open android",
-    "cap:assets:android": "npx capacitor-assets generate --android --iconBackgroundColor #FFF4D6 --splashBackgroundColor #FFF8EC"
+    "cap:assets:android": "npx capacitor-assets generate --android --iconBackgroundColor #D1FAE5 --splashBackgroundColor #FFF8EC"
   },
   "dependencies": {
     "@capacitor-community/text-to-speech": "^9.0.1",

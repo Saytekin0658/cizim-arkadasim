@@ -12,6 +12,8 @@ export default function DrawingCanvas({
   const [penPos, setPenPos] = useState(null);
   const [animFinished, setAnimFinished] = useState(false);
 
+  const baseStroke = animal.strokeWidth ?? 6;
+  const isThinLine = baseStroke <= 3.5;
   const activePaths = !isCompleted ? animal.steps[currentStep]?.paths ?? [] : [];
 
   useEffect(() => {
@@ -36,7 +38,7 @@ export default function DrawingCanvas({
     });
 
     const totalLength = metrics.reduce((acc, m) => acc + m.length, 0);
-    const totalDuration = Math.min(Math.max(totalLength * 3.2, 650), 1700);
+    const totalDuration = Math.min(Math.max(totalLength * 3.2, 650), 2100);
     const startTime = performance.now();
 
     const tick = (now) => {
@@ -126,7 +128,7 @@ export default function DrawingCanvas({
               d={p.d}
               fill={p.isFilled ? '#334155' : 'none'}
               stroke="#334155"
-              strokeWidth={6}
+              strokeWidth={p.strokeWidth ?? baseStroke}
               strokeLinecap="round"
               strokeLinejoin="round"
             />
@@ -144,7 +146,7 @@ export default function DrawingCanvas({
               d={p.d}
               fill={p.isFilled && animFinished ? '#EF4444' : 'none'}
               stroke="#EF4444"
-              strokeWidth={7.5}
+              strokeWidth={(p.strokeWidth ?? baseStroke) + (isThinLine ? 0.9 : 1.5)}
               strokeLinecap="round"
               strokeLinejoin="round"
             />
@@ -153,8 +155,13 @@ export default function DrawingCanvas({
         {/* Çizgiyi takip eden kalem/nokta göstergesi */}
         {penPos && !isCompleted && (
           <g transform={`translate(${penPos.x}, ${penPos.y})`}>
-            <circle r="11" fill="#EF4444" opacity="0.22" />
-            <circle r="6.5" fill="#EF4444" stroke="#FFFFFF" strokeWidth="2.5" />
+            <circle r={isThinLine ? 8.5 : 11} fill="#EF4444" opacity="0.22" />
+            <circle
+              r={isThinLine ? 5 : 6.5}
+              fill="#EF4444"
+              stroke="#FFFFFF"
+              strokeWidth={isThinLine ? 2 : 2.5}
+            />
           </g>
         )}
       </svg>

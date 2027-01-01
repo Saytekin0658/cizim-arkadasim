@@ -51,6 +51,7 @@ export function mergeFigures(builtInAnimals, remoteFigures = []) {
  * vs builtInAnimals in localStorage so offline mode continues to work seamlessly.
  */
 export async function syncRemoteCatalog(builtInAnimals) {
+  if (import.meta.env.DEV) return null;
   if (typeof fetch === 'undefined') return null;
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return null;
 

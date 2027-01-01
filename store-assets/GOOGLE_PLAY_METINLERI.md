@@ -2,9 +2,9 @@
 
 ## 1. Mağaza Girişi (Store Listing)
 
-### Uygulama Adı (15 / 30 karakter)
+### Uygulama Adı (23 / 30 karakter)
 ```text
-Çizim Arkadaşım
+Mika: Çizim ve Gelişim
 ```
 
 ### Kısa Açıklama (73 / 80 karakter)
@@ -14,7 +14,7 @@
 
 ### Tam Açıklama
 ```text
-Çizim Arkadaşım, 5-7 yaş arası çocukların gerçek kağıt ve kalemle adım adım resim çizmeyi öğrenmesi için tasarlanmış eğlenceli ve güvenli bir çizim rehberidir!
+Mika: Çizim ve Gelişim, 5-7 yaş arası çocukların gerçek kağıt ve kalemle adım adım resim çizmeyi öğrenmesi için tasarlanmış eğlenceli ve güvenli bir çizim ve gelişim uygulamasıdır!
 
 Çocuğunuz ekrana bakarak adım adım çizgileri takip eder, kendi kağıdına çizer ve her adımda Türkçe sesli yönergelerle desteklenir. Okuma-yazma gerektirmeyen büyük ikonlu arayüzü sayesinde çocuklar tek başına kolayca kullanabilir.
 
@@ -26,7 +26,7 @@
 • Üyelik Gerektirmez ve Çevrimdışı: Hesap açma veya üyelik ücreti olmadan, internet bağlantısı gerektirmeden her yerde kullanılabilir.
 • Sürekli Gelişen İçerik: İlerleyen güncellemelerle yeni yaş seviyeleri (7-9 Yaş, 9+ Yaş) ve yeni çizim kategorileri eklenecektir.
 
-Kağıt ve kalemleri hazırlayın, Çizim Arkadaşım ile çizmeye başlayalım!
+Kağıt ve kalemleri hazırlayın, Mika ile çizmeye ve keşfetmeye başlayalım!
 ```
 
 ---

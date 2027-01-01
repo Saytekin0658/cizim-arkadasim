@@ -4,6 +4,7 @@ dist
 .env*
 *.keystore
 *.jks
+*.aab
 KEYSTORE_YEDEK_GIZLI.txt
 *.base64.txt
 android/local.properties

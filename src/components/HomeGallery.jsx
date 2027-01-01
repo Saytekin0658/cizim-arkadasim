@@ -6,6 +6,7 @@ import {
   LayoutGrid,
   Palette,
   PawPrint,
+  Sparkles,
   Star,
   Volume2,
   VolumeX,
@@ -51,6 +52,8 @@ function CategoryIcon({ id, className }) {
       return <Gift className={className} strokeWidth={2.5} />;
     case 'arac':
       return <Car className={className} strokeWidth={2.5} />;
+    case 'kahraman':
+      return <Sparkles className={className} strokeWidth={2.5} />;
     default:
       return <LayoutGrid className={className} strokeWidth={2.5} />;
   }
@@ -60,13 +63,26 @@ export default function HomeGallery({
   animals,
   completedIds,
   soundEnabled,
+  selectedAgeGroup,
+  ageGroupCounts,
+  pendingPanelCount,
+  onSelectAgeGroup,
+  onOpenPanel,
   onToggleSound,
   onSelectAnimal,
 }) {
   const [selectedCategory, setSelectedCategory] = useState('hepsi');
-  const filteredAnimals = animals.filter((item) =>
-    matchesCategory(item, selectedCategory)
+  const isHeroesGroup = selectedAgeGroup === 'kahramanlar';
+  const ageCategories = CATEGORIES.filter((cat) => cat.id !== 'kahraman');
+  const ageAnimals = animals.filter(
+    (item) => (item.ageGroup || '5-7') === selectedAgeGroup
   );
+  const completedInAgeGroup = ageAnimals.filter((item) =>
+    completedIds.includes(item.id)
+  ).length;
+  const filteredAnimals = isHeroesGroup
+    ? ageAnimals
+    : ageAnimals.filter((item) => matchesCategory(item, selectedCategory));
 
   const handleSelectCategory = (catId) => {
     if (catId === selectedCategory) return;
@@ -85,7 +101,7 @@ export default function HomeGallery({
           <div className="flex items-center gap-2 bg-white/90 px-4 py-2.5 rounded-2xl border-2 border-amber-100 shadow-sm">
             <Star className="w-6 h-6 text-amber-400 fill-amber-400" strokeWidth={2.5} />
             <span className="text-lg sm:text-xl font-extrabold text-slate-700 tabular-nums">
-              {completedIds.length} / {animals.length}
+              {completedInAgeGroup} / {ageAnimals.length}
             </span>
           </div>
         </div>
@@ -112,34 +128,41 @@ export default function HomeGallery({
         </div>
       </header>
 
-      <LevelStrip totalFigures={animals.length} soundEnabled={soundEnabled} />
+      <LevelStrip
+        ageGroupCounts={ageGroupCounts}
+        selectedAgeGroup={selectedAgeGroup}
+        onSelectAgeGroup={onSelectAgeGroup}
+        soundEnabled={soundEnabled}
+      />
 
-      <nav
-        aria-label="Kategoriler"
-        className="grid grid-cols-6 gap-1.5 sm:gap-2.5 mb-5"
-      >
-        {CATEGORIES.map((cat) => {
-          const active = selectedCategory === cat.id;
-          return (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => handleSelectCategory(cat.id)}
-              aria-label={cat.label}
-              aria-pressed={active}
-              style={{
-                backgroundColor: active ? cat.color : 'rgba(255,255,255,0.92)',
-                color: active ? '#FFFFFF' : cat.color,
-              }}
-              className={`h-14 rounded-2xl border-4 border-white flex items-center justify-center active:scale-95 transition-all duration-150 ${
-                active ? 'shadow-lg scale-105' : 'shadow-sm'
-              }`}
-            >
-              <CategoryIcon id={cat.id} className="w-7 h-7" />
-            </button>
-          );
-        })}
-      </nav>
+      {!isHeroesGroup && (
+        <nav
+          aria-label="Kategoriler"
+          className="grid grid-cols-6 gap-1.5 sm:gap-2.5 mb-5"
+        >
+          {ageCategories.map((cat) => {
+            const active = selectedCategory === cat.id;
+            return (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => handleSelectCategory(cat.id)}
+                aria-label={cat.label}
+                aria-pressed={active}
+                style={{
+                  backgroundColor: active ? cat.color : 'rgba(255,255,255,0.92)',
+                  color: active ? '#FFFFFF' : cat.color,
+                }}
+                className={`h-14 rounded-2xl border-4 border-white flex items-center justify-center active:scale-95 transition-all duration-150 ${
+                  active ? 'shadow-lg scale-105' : 'shadow-sm'
+                }`}
+              >
+                <CategoryIcon id={cat.id} className="w-7 h-7" />
+              </button>
+            );
+          })}
+        </nav>
+      )}
 
       <main className="grid grid-cols-2 sm:grid-cols-3 gap-4 flex-1 content-start">
         {filteredAnimals.map((animal) => (
@@ -152,7 +175,10 @@ export default function HomeGallery({
         ))}
       </main>
 
-      <UpcomingFooterCard />
+      <UpcomingFooterCard
+        onOpenPanel={onOpenPanel}
+        pendingCount={pendingPanelCount}
+      />
     </div>
   );
 }
