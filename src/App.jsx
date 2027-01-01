@@ -6,6 +6,7 @@ import { animals as builtInAnimals } from './data/animals';
 import { draftFigures as builtInDrafts } from './data/drafts';
 import { AGE_GROUPS, normalizeFigure } from './data/ageGroups';
 import HomeGallery from './components/HomeGallery';
+import StartupIntro from './components/StartupIntro';
 import DrawingGuide from './pages/DrawingGuide';
 import ApprovalPanel from './pages/ApprovalPanel';
 import {
@@ -44,6 +45,7 @@ function shouldOpenPanelFromLocation() {
 }
 
 export default function App() {
+  const [showIntro, setShowIntro] = useState(() => !shouldOpenPanelFromLocation());
   const [selectedAnimalId, setSelectedAnimalId] = useState(null);
   const [showPanel, setShowPanel] = useState(() => shouldOpenPanelFromLocation());
   const [selectedAgeGroup, setSelectedAgeGroup] = useState('5-7');
@@ -359,17 +361,20 @@ export default function App() {
   }
 
   return (
-    <HomeGallery
-      animals={allAnimals}
-      completedIds={completedIds}
-      soundEnabled={soundEnabled}
-      selectedAgeGroup={selectedAgeGroup}
-      ageGroupCounts={ageGroupCounts}
-      pendingPanelCount={pendingPanelCount}
-      onSelectAgeGroup={setSelectedAgeGroup}
-      onOpenPanel={openPanel}
-      onToggleSound={handleToggleSound}
-      onSelectAnimal={handleSelectAnimal}
-    />
+    <>
+      {showIntro && <StartupIntro onFinish={() => setShowIntro(false)} />}
+      <HomeGallery
+        animals={allAnimals}
+        completedIds={completedIds}
+        soundEnabled={soundEnabled}
+        selectedAgeGroup={selectedAgeGroup}
+        ageGroupCounts={ageGroupCounts}
+        pendingPanelCount={pendingPanelCount}
+        onSelectAgeGroup={setSelectedAgeGroup}
+        onOpenPanel={openPanel}
+        onToggleSound={handleToggleSound}
+        onSelectAnimal={handleSelectAnimal}
+      />
+    </>
   );
 }
